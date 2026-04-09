@@ -1,4 +1,8 @@
-function Square({ value }) {
+type SquareProps = {
+  value: string;
+}
+
+function Square({ value }: SquareProps) {
   return <button className="square">{value}</button>
 }
 
