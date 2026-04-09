@@ -1,8 +1,8 @@
-export default function Square() {
+export default function Board() {
   return (
     <>
       <div className="board-row">
-        <button classname="square">1</button>
+        <button classname="square">1a</button>
         <button classname="square">2</button>
         <button classname="square">3</button>
       </div>
